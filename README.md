@@ -1,4 +1,4 @@
-# Hand-Voice-Controlled-Robot
+# Hand-Voice-Controlled-Robot Car
 An Arduino-based robotic car controlled in real-time using Python, OpenCV (Hand Gestures), and Vosk (Offline Voice Commands).
 # 🚗 Hand and Voice Control System with AI Assistant
 
